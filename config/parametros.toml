@@ -1,0 +1,4 @@
+[procesamiento]
+tolerancia_contable = 1.0
+tolerancia_contraste = 0.5
+umbral_comparativo = 0.05

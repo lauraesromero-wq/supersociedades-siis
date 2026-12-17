@@ -1,0 +1,84 @@
+﻿grupo;variable;incluir
+Llave obligatoria;nit;1
+Llave obligatoria longitudinal;anio;1
+Identificación y controles;razon_social;1
+Identificación y controles;razon_social_original;1
+Identificación y controles;razon_social_limpia;1
+Identificación y controles;anio_referencia_razon_social;1
+Identificación y controles;marco_niif;1
+Identificación y controles;tipo_reporte;1
+Identificación y controles;fecha_corte;1
+Identificación y controles;control_activos_cuadra;1
+Identificación y controles;control_ganancia_cuadra;1
+Solo base ancha;anio_primer_reporte;1
+Solo base ancha;anio_ultimo_reporte;1
+Solo base ancha;numero_anios_reportados;1
+Solo base ancha;anios_reportados;1
+Solo base ancha;caratula_multianio;1
+Solo base ancha;caratula_con_datos_anteriores;1
+Solo base ancha;presente;1
+Carátula;CAR_Razón social de la sociedad;1
+Carátula;CAR_Objeto social principal;1
+Carátula;CAR_Clasificación Industrial Internacional Uniforme Versión 4 A.C (CIIU);1
+Carátula;CAR_Corte de cuentas según estatutos;1
+Carátula;CAR_Fecha en que se inició la situación de control (Aaaa-Mm-Dd);1
+Carátula;CAR_Estado actual;1
+Carátula;CAR_Tipo societario;1
+Carátula;CAR_La sociedad es;1
+Carátula;CAR_Dirección de notificación judicial registrada en Cámara de Comercio;1
+Carátula;CAR_Departamento de la dirección de notificación judicial;1
+Carátula;CAR_Ciudad de la dirección de notificación judicial;1
+Carátula;CAR_Dirección del domicilio;1
+Carátula;CAR_Departamento de la dirección del domicilio;1
+Carátula;CAR_Ciudad de la dirección del domicilio;1
+Carátula;CAR_Teléfono del domicilio;1
+Carátula;CAR_Celular corporativo;1
+Carátula;CAR_E-mail de la sociedad;1
+Carátula;CAR_Matricula mercantil número;1
+Carátula;CAR_Domicilio casa matriz sucursal de sociedad extranjera;1
+Carátula;CAR_País del domicilio casa matriz sucursal de sociedad extranjera;1
+Carátula;CAR_Alguna de las entidades consolidadas posee inversiones en asociadas;1
+Carátula;CAR_Alguna de las entidades consolidadas posee inversiones en negocios conjuntos;1
+Carátula;CAR_La compañía está obligada a tener Revisor fiscal?;1
+Carátula;CAR_El Revisor fiscal pertenece a una firma?;1
+Carátula;CAR_A que firma pertenece el Revisor Fiscal?;1
+Carátula;CAR_Los estados finacieros estan acompañados del dictamen del Revisor fiscal?;1
+Carátula;CAR_Concepto del Revisor fiscal en su informe;1
+Carátula;CAR_Estos estados financieros presentan información reexpresada?;1
+Carátula;CAR_La información reexpresada corresponde a:;1
+Carátula;CAR_Reexpresión según normatividad que aplique;1
+Carátula;CAR_Unidad de diligenciamiento utilizada en este reporte;1
+Carátula;CAR_El Máximo Órgano Social aprobó distribuir utilidades del ejercicio inmediatamente anterior;1
+Carátula;CAR_Valor de las utilidades decretadas en miles de pesos (ejercicio inmediatamente anterior);1
+Carátula;CAR_Fecha de constitución (Aaaa-Mm-Dd);1
+Carátula;CAR_Fecha de vencimiento (Aaaa-Mm-Dd);1
+Carátula;CAR_La Entidad posee inversiones en subsidiarias, asociadas y/o negocios conjuntos?;1
+Carátula;CAR_CAPITULO X:¿Durante el año correspondiente al corte de la información que está presentando, la empresa desarrolló actividades inmobiliarias, se dedicó habitualmente a la comercialización de metales preciosos y piedras preciosas o realizó actividades con activos virtuales?;1
+Carátula;CAR_CAPITULO XIII:¿Durante el año correspondiente al corte de la información que está presentando, la empresa realizó negocios o transacciones internacionales o celebró contratos con Entidades Estatales?;1
+Carátula;CAR_En virtud del artículo 56 del CPACA: ¿Autoriza a la Superintendencia de Sociedades a la notificación electrónica de los actos administrativos?;1
+Carátula;CAR_E-mail de notificación electrónica;1
+Carátula;CAR_Dirección de notificación física;1
+Carátula;CAR_Departamento de notificación física;1
+Carátula;CAR_Ciudad (Municipio) de notificación física;1
+Carátula;CAR_De conformidad con lo dispuesto en el artículo 56 del CPACA, el suscrito autoriza a la Superintendencia de Sociedades para que, a partir de la fecha de presentación del informe, realice la notificación electrónica de los actos administrativos que correspondan.;1
+Carátula;CAR_Información general;1
+ESF;ESF_Activos corrientes totales;1
+ESF;ESF_Total de activos no corrientes;1
+ESF;ESF_Total de activos;1
+ESF;ESF_Pasivos corrientes totales;1
+ESF;ESF_Total de pasivos no corrientes;1
+ESF;ESF_Total pasivos;1
+ESF;ESF_Patrimonio total;1
+ESF;ESF_Total de patrimonio y pasivos;1
+ERI;ERI_Ingresos de actividades ordinarias;1
+ERI;ERI_Ganancia bruta;1
+ERI;ERI_Ganancia (pérdida) por actividades de operación;1
+ERI;ERI_Ganancia (pérdida), antes de impuestos;1
+ERI;ERI_Ingreso (gasto) por impuestos;1
+ERI;ERI_Ganancia (pérdida);1
+EFE;EFE_Ganancia (pérdida);1
+EFE;EFE_Flujos de efectivo netos procedentes de (utilizados en) actividades de operación;1
+EFE;EFE_Flujos de efectivo netos procedentes de (utilizados en) actividades de inversión;1
+EFE;EFE_Flujos de efectivo netos procedentes de (utilizados en) actividades de financiación;1
+EFE;EFE_Efectivo y equivalentes al efectivo al principio del periodo;1
+EFE;EFE_Efectivo y equivalentes al efectivo al final del periodo;1

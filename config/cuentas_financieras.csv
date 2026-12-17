@@ -1,0 +1,21 @@
+formulario,codigo,nombre,alias,unidad
+ESF,CurrentAssets,Activos corrientes totales,,miles COP
+ESF,NoncurrentAssets,Total de activos no corrientes,,miles COP
+ESF,Assets,Total de activos,,miles COP
+ESF,CurrentLiabilities,Pasivos corrientes totales,,miles COP
+ESF,NoncurrentLiabilities,Total de pasivos no corrientes,,miles COP
+ESF,Liabilities,Total pasivos,,miles COP
+ESF,Equity,Patrimonio total,,miles COP
+ESF,EquityAndLiabilities,Total de patrimonio y pasivos,,miles COP
+ERI,Revenue,Ingresos de actividades ordinarias,,miles COP
+ERI,GrossProfit,Ganancia bruta,,miles COP
+ERI,ProfitLossFromOperatingActivities,Ganancia (pérdida) por actividades de operación,GananciaPerdidaPorActividadesDeOperacion,miles COP
+ERI,ProfitLossBeforeTax,"Ganancia (pérdida), antes de impuestos",,miles COP
+ERI,IncomeTaxExpenseContinuingOperations,Ingreso (gasto) por impuestos,,miles COP
+ERI,ProfitLoss,Ganancia (pérdida),,miles COP
+EFE,ProfitLoss,Ganancia (pérdida),,miles COP
+EFE,CashFlowsFromUsedInOperatingActivities,Flujos de efectivo netos procedentes de (utilizados en) actividades de operación,,miles COP
+EFE,CashFlowsFromUsedInInvestingActivities,Flujos de efectivo netos procedentes de (utilizados en) actividades de inversión,,miles COP
+EFE,CashFlowsFromUsedInFinancingActivities,Flujos de efectivo netos procedentes de (utilizados en) actividades de financiación,,miles COP
+EFE,CashAndCashEquivalents,Efectivo y equivalentes al efectivo al principio del periodo,,miles COP
+EFE,CashAndCashEquivalents,Efectivo y equivalentes al efectivo al final del periodo,,miles COP
