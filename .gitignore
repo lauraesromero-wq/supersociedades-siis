@@ -38,3 +38,9 @@ Thumbs.db
 .vscode/
 build/
 dist/
+# Permitir insumos originales del SIIS
+data/raw/**
+!data/raw/**/
+!data/raw/**/*.xlsx
+!data/raw/.gitkeep
+data/raw/**/~$*.xlsx

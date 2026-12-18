@@ -19,7 +19,7 @@ En cada notebook, seleccione el kernel del entorno virtual (Select Kernel → Py
 
 ## 2. Descargar y organizar los datos
 
-Abra el [portal de reportes masivos del SIIS](https://siis.ia.supersociedades.gov.co/#/massivereports). Descargue manualmente los cuatro formularios de cada tipo y año, sin modificar los originales. Organice los XLSX en data/raw con los nombres de categoría siguientes:
+El repositorio incluye los insumos históricos del periodo 2021–2025 disponibles para el proyecto, organizados en la carpeta data/raw/. No es necesario descargarlos nuevamente para ejecutar los notebooks. Para incorporar nuevos años, descargue los formularios correspondientes desde el portal SIIS (https://siis.ia.supersociedades.gov.co/#/massivereports). 
 
 ```text
 data/raw/
@@ -93,12 +93,14 @@ Descargue los formularios, cree las correspondientes carpetas de año en data/ra
 
 ## 7. Git y colaboración
 
-El repositorio contiene código, configuración y documentación. Los insumos, resultados, entornos virtuales y estado local quedan excluidos por .gitignore. Nunca publique bases, archivos de auditoría o credenciales.
+El repositorio contiene código, configuración, documentación e insumos originales del SIIS. Los resultados generados, entornos virtuales y archivos temporales quedan excluidos mediante .gitignore.
 
-Para trabajar en un repositorio ya autorizado:
+Solo se permite incorporar en data/raw los archivos Excel originales del SIIS cuya redistribución pública esté autorizada. No publique bases procesadas, informes de auditoría ni credenciales.
+
+Para trabajar en el repositorio:
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
+git clone https://github.com/lauraesromero-wq/supersociedades-siis.git
 cd supersociedades-siis
 git switch -c mejora
 # Realice y revise los cambios
@@ -109,7 +111,11 @@ git commit -m "Describe el cambio"
 git push -u origin mejora
 ```
 
-Abra un pull request para revisión antes de integrar la rama principal. Al compartir una actualización, limpie las salidas de las celdas de los notebooks y compruebe que no contengan datos empresariales. No suba data/raw, data/staging ni data/processed.
+Para incorporar nuevos años de información, organice los formularios originales en las carpetas correspondientes de data/raw y registre los cambios mediante Git.
+
+Abra un pull request para revisión antes de integrar los cambios a la rama principal. Al compartir una actualización, limpie las salidas de las celdas de los notebooks y compruebe que no contengan datos empresariales.
+
+No suba los archivos de data/staging ni data/processed.
 
 ## 8. Solución de problemas
 
